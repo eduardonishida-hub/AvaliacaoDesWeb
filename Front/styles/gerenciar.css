@@ -1,0 +1,159 @@
+/* Remove margens e espaçamentos padrões */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Facilita o controle dos tamanhos */
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    /* Define a fonte */
+    background-color: #d3d3d3;
+    /* Cor de fundo */
+
+    min-height: 100vh;
+    /* Ocupa toda a altura da tela */
+
+    display: flex;
+    /* Ativa Flexbox */
+    flex-direction: column;
+    /* Organiza os itens em coluna */
+
+    align-items: center;
+    /* Centraliza horizontalmente */
+
+    padding: 30px;
+    /* Espaço interno */
+}
+
+/* Título principal */
+h1 {
+    color: #2c3e50;
+    /* Cor do texto */
+
+    margin-bottom: 10px;
+    /* Espaço abaixo */
+}
+
+/* Texto abaixo do título */
+p {
+    color: #7f8c8d;
+    /* Cor cinza */
+
+    margin-bottom: 25px;
+    /* Distância até o próximo elemento */
+}
+
+/* Subtítulo */
+h2 {
+    color: #34495e;
+    /* Cor do texto */
+
+    margin-bottom: 20px;
+    /* Espaço abaixo */
+}
+
+/* Lista de tarefas */
+#listaProdutos {
+    list-style: none;
+    /* Remove as bolinhas da lista */
+
+    width: 100%;
+    /* Ocupa toda largura disponível */
+
+    max-width: 700px;
+    /* Limita a largura */
+
+    margin-bottom: 25px;
+    /* Espaço abaixo da lista */
+}
+
+/* Cada tarefa adicionada via JavaScript */
+#listaProdutos pd {
+    background-color: white;
+    /* Fundo branco */
+
+    padding: 15px;
+    /* Espaço interno */
+
+    margin-bottom: 10px;
+    /* Espaço entre as tarefas */
+
+    border-radius: 8px;
+    /* Bordas arredondadas */
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    /* Sombra */
+
+    border-left: 5px solid #000000;
+    /* Barra preta à esquerda */
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    /* Remove sublinhado */
+}
+
+/* Botões */
+button {
+    background-color: #000000;
+    /* Cor azul */
+
+    color: white;
+    /* Texto branco */
+
+    border: none;
+    /* Remove a borda */
+
+    padding: 10px 18px;
+    /* Espaçamento interno */
+
+    border-radius: 6px;
+    /* Arredonda os cantos */
+
+    cursor: pointer;
+    /* Vira mãozinha */
+
+    margin: 5px;
+    /* Espaço entre botões */
+
+    font-size: 15px;
+    /* Tamanho da fonte */
+
+    transition: 0.3s;
+    /* Cria animação suave */
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    background-color: #808080;
+    /* Azul mais escuro */
+
+    transform: scale(1.05);
+    /* Aumenta levemente */
+}
+
+.edit-button {
+    background-color: #000000;
+}
+
+.edit-button:hover {
+    background-color: #808080;
+}
+
+.delete-button {
+    background-color: #000000;
+}
+
+.delete-button:hover {
+    background-color: #808080;
+}
+
+/* Efeito ao clicar */
+button:active {
+    transform: scale(0.98);
+    /* Dá efeito de botão pressionado */
+}

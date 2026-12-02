@@ -1,0 +1,220 @@
+/* Remove margens e espaçamentos padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Facilita o controle dos tamanhos */
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    /* Fonte utilizada */
+    background-color: #d3d3d3;
+    /* Cor de fundo da página */
+
+    display: flex;
+    /* Ativa Flexbox */
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    align-items: center;
+    /* Centraliza verticalmente */
+
+    min-height: 100vh;
+    /* Ocupa toda altura da tela */
+}
+
+/* Container principal */
+main {
+    background-color: white;
+    /* Fundo branco */
+
+    padding: 30px;
+    /* Espaçamento interno */
+
+    width: 500px;
+    /* Largura da caixa */
+
+    border-radius: 10px;
+    /* Bordas arredondadas */
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    /* Sombra suave */
+}
+
+/* Cabeçalho */
+header {
+    text-align: left;
+    /* Centraliza os textos */
+
+    margin-bottom: 25px;
+    /* Espaço abaixo do header */
+}
+
+/* Título principal */
+h1 {
+    color: #000000;
+    /* Cor do texto */
+
+    margin-bottom: 10px;
+    /* Espaço para o parágrafo */
+}
+
+/* Texto abaixo do título */
+header p {
+    color: #7f8c8d;
+    /* Cor cinza */
+
+    font-size: 15px;
+    /* Tamanho da fonte */
+}
+
+/* Área que contém o texto "Dados das tarefas" */
+section div:first-child {
+    text-align: left;
+    /* Centraliza o conteúdo */
+
+    margin-bottom: 20px;
+    /* Espaço abaixo */
+}
+
+/* Texto menor */
+section div:first-child span {
+    color: #808080;
+    /* Cinza */
+
+    font-weight: bold;
+    /* Deixa o texto em negrito */
+}
+
+/* Subtítulo */
+section div:first-child h2 {
+    margin-top: 5px;
+    /* Espaço acima */
+
+    color: #000000;
+    /* Cor do título */
+}
+
+/* Área dos campos */
+.fields {
+    display: flex;
+    /* Ativa Flexbox */
+
+    flex-direction: column;
+    /* Deixa os itens em coluna */
+
+    gap: 10px;
+    /* Espaço entre os campos */
+}
+
+/* Cada campo individual */
+.field {
+    display: flex;
+    /* Ativa Flexbox */
+
+    flex-direction: column;
+    /* Label em cima e input embaixo */
+}
+
+/* Nome dos campos */
+.field span {
+    margin-bottom: 5px;
+    /* Distância até o input */
+
+    font-weight: bold;
+    /* Texto em negrito */
+}
+
+/* Inputs */
+input {
+    padding: 10px;
+    /* Espaçamento interno */
+
+    border: 1px solid #ccc;
+    /* Borda cinza */
+
+    border-radius: 6px;
+    /* Cantos arredondados */
+
+    font-size: 14px;
+    /* Tamanho da fonte */
+}
+
+/* Quando clicar no input */
+input:focus {
+    outline: none;
+    /* Remove borda padrão azul */
+
+    border-color: #2d3236f3;
+    /* Troca a cor da borda */
+
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.212);
+    /* Adiciona brilho */
+}
+
+/* Área do botão principal */
+.action {
+    margin-top: 40px;
+    /* Espaço acima */
+
+    text-align: center;
+    /* Centraliza o botão */
+}
+
+/* Todos os botões */
+button {
+    padding: 10px 18px;
+    /* Espaçamento interno */
+
+    border: none;
+    /* Remove borda */
+
+    border-radius: 6px;
+    /* Arredonda os cantos */
+
+    background-color: #000000;
+    /* Cor azul */
+
+    color: white;
+    /* Cor do texto */
+
+    cursor: pointer;
+    /* Vira mãozinha */
+
+    transition: 0.3s;
+    /* Cria animação suave */
+
+    margin: 20px;
+    /* Espaço entre botões */
+}
+
+/* Efeito quando passar o mouse */
+button:hover {
+    background-color: #808080;
+    /* Azul mais escuro */
+
+    transform: scale(1.03);
+    /* Aumenta levemente */
+}
+
+/* Mensagem de retorno do sistema */
+.feedback {
+    text-align: center;
+    /* Centraliza texto */
+
+    margin-top: 15px;
+    /* Espaço acima */
+
+    margin-bottom: 15px;
+    /* Espaço abaixo */
+
+    font-weight: bold;
+    /* Destaque na mensagem */
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    /* Remove sublinhado */
+}

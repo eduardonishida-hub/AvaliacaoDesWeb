@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de tarefas</title>
+    <link rel="stylesheet" href="/Front/styles/index.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1> Movimentação de produtos</h1>
+        </header>
+
+        <section>
+            <div>
+                <h2>Gerenciar movimentação</h2>
+                <span>Dados dos produtos</span>
+            </div>
+            <div class="fields">
+                <label class="field">
+                    <span>ID:</span>
+                    <input type="number" id="id" placeholder="Ex: 007" autocomplete="off">
+                </label>
+
+                <label class="field">
+                    <span>Produto:</span>
+                    <input type="text" id="produto" placeholder="Nome do produto" autocomplete="off">
+                </label>
+
+                <label class="field">
+                    <span>Quantidade:</span>
+                    <input type="number" id="quantidade" placeholder="Quantidade" autocomplete="off">
+                </label>
+
+                <label class="field">
+                    <span>Movimentação:</span>
+                    <input type="text" id="movimentacao" placeholder="Movimentação" autocomplete="off">
+                </label>
+
+                <label class="field">
+                    <span>Responsável:</span>
+                    <input type="text" id="responsavel" placeholder="Nome do responsável" autocomplete="off">
+                </label>
+
+            </div>
+
+            <div class="action">
+                <button class="primary" type="button" onclick="criar()">Criar produto</button>
+                
+                <a href="/Front/gerenciar.html">
+                    <button type="button">Gerenciar produtos</button>
+                </a>
+            </div>
+            
+            <p class="feedback" id="resultado"></p>
+
+
+        </section>
+
+        <script src="/Front/scripts/index.js"></script>
+
+    </main>
+
+
+</body>
+
+</html>
